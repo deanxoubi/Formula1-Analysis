@@ -66,4 +66,4 @@ PosDiff as a metric has real weaknesses. It does not account for safety cars, we
 - Adding more seasons to make the findings more robust
 - Incorporating lap time and tire data to build a more complete picture of race performance
 - A circuit by circuit breakdown to identify which specific tracks are most and least predictable
-- Separating DNFs and penalty driven position changes from genuine racing performancegit 
+- Separating DNFs and penalty driven position changes from genuine racing performance
