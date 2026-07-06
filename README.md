@@ -19,12 +19,15 @@ That question became this project.
 ## Key Findings
 
 **1. Leclerc is underperforming, not Ferrari**
+
 Charles Leclerc finished an average of 2.43 positions worse than he qualified across both seasons, the worst mark on the entire grid. As a Leclerc fan I always blamed the car, but his teammate Carlos Sainz averaged just +0.25 in the same Ferrari. Same car, completely different outcomes. The data points to something in how Leclerc manages races specifically, whether that is strategy, incidents under pressure, or aggressive driving, rather than the equipment letting him down.
 
 **2. Pole position is sticky, but P2 and P3 are not**
+
 Across both seasons pole position converted to a race win 61% of the time on average. But P2 converted just 36% of the time and P3 dropped to only 18%. Once you are off the front row the chaos begins. Drivers in P2 and P3 are close enough to the leader to feel pressure but also have traffic behind them hunting them down, which likely leads to more aggressive strategy calls and higher risk decisions throughout the race.
 
 **3. A closer title fight produces more predictable racing**
+
 The overall correlation between qualifying and race position was 0.65 in 2021 and dropped to 0.59 in 2023, despite Verstappen being even more dominant in 2023. When the championship is on the line every race, drivers and teams play it safe and protect their positions. In 2023, with the title effectively decided early, the midfield became more chaotic as teams experimented freely with nothing to lose.
 
 ## How to Run It
